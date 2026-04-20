@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kidney Care</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff00cc, #ff66cc);
+            padding: 15px 50px;
+            color: white;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 18px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .home {
+            background: #e6b3d9;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .home h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .home span {
+            color: #660033;
+            font-weight: bold;
+        }
+
+        .home p {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .section {
+            padding: 40px 60px;
+        }
+
+        .symptoms-list {
+            list-style: none;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .responsive-img {
+            width: 150px;
+            margin-top: 10px;
+        }
+
+        #diet-planner {
+            padding: 40px 60px;
+        }
+
+        .diet-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .diet-box {
+            flex: 1;
+            background: #e6ccda;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .dos-donts-grid {
+            display: flex;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .dos, .donts {
+            flex: 1;
+            background: #e6ccda;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: linear-gradient(90deg, #ff00cc, #ff66cc);
+            text-align: center;
+            padding: 10px;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <img src="favicon.png" width="50">
+        <a href="#" class="logo">Daily Nutrition Plan for Kidney Patients</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#symptoms">Symptoms</a>
+            <a href="#diet-planner">Diet Planner</a>
+            <a href="#dos-donts">Dos and Don'ts</a>
+        </nav>
+    </div>
+</header>
+
+<section id="home" class="home">
+    <h1>Welcome to <span>KidneyCare</span></h1>
+    <p>Your guide to a healthier kidney-friendly lifestyle.</p>
+    <p>Follow a kidney-friendly diet with our curated plans and tips.</p>
+</section>
+
+<section id="symptoms" class="section">
+    <h2>Symptoms of Kidney Disease</h2>
+
+    <ul class="symptoms-list">
+        <li>
+            <h3>Fatigue</h3>
+            <img src="download.jpg" class="responsive-img">
+        </li>
+    </ul>
+</section>
+
+<section id="diet-planner">
+    <h2>Diet Planner of KidneyCare</h2>
+
+    <div class="diet-container">
+        <div class="diet-box">
+            <h3>Recommended Foods:</h3>
+            <ul>
+                <li>Low-sodium vegetables (zucchini, bell peppers)</li>
+                <li>Fruits like apples and berries</li>
+                <li>Lean protein (egg whites, fish)</li>
+                <li>Whole grains</li>
+            </ul>
+        </div>
+
+        <div class="diet-box">
+            <h3>Foods to Avoid:</h3>
+            <ul>
+                <li>High-potassium foods</li>
+                <li>Processed foods</li>
+                <li>Dark sodas</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="dos-donts" class="section">
+    <h2>Dos and Don'ts</h2>
+
+    <div class="dos-donts-grid">
+        <div class="dos">
+            <h3>Dos</h3>
+            <ul>
+                <li>Drink water</li>
+                <li>Follow doctor advice</li>
+                <li>Low-sodium meals</li>
+                <li>Exercise moderately</li>
+            </ul>
+        </div>
+
+        <div class="donts">
+            <h3>Don'ts</h3>
+            <ul>
+                <li>Skip medications</li>
+                <li>High-potassium foods</li>
+                <li>Overeat</li>
+                <li>Ignore symptoms</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© Made by Akshay and Team</p>
+</footer>
+
+</body>
+</html>
